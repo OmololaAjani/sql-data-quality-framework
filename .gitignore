@@ -1,0 +1,17 @@
+
+# Python
+__pycache__/
+*.pyc
+*.sqlite3
+*.db
+*.pkl
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+thumbs.db
+
+# Excel temporary files
+~$*.xlsx
